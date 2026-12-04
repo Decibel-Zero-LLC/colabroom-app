@@ -1,0 +1,1 @@
+Town names and positions come from GeoNames (geonames.org), under the Creative Commons Attribution 4.0 licence (creativecommons.org/licenses/by/4.0). We kept the larger places and grouped them into areas. GeoNames gives no warranty.

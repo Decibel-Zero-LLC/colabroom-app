@@ -1,22 +1,22 @@
 {
   "build": {
-    "name": "0.6.1107",
-    "number": 1107
+    "name": "0.6.1491",
+    "number": 1491
   },
   "build_flags": [
     "--release",
     "--dump-info",
     "--source-maps",
     "--dart-define=AUTH_REDIRECT_URL=https://app.colabroom.com/",
-    "--dart-define=BUILD_REF=b49419c",
-    "--build-name=0.6.1107",
-    "--build-number=1107",
-    "--dart-define=BUILD_NUMBER=1107"
+    "--dart-define=BUILD_REF=de8c79e",
+    "--build-name=0.6.1491",
+    "--build-number=1491",
+    "--dart-define=BUILD_NUMBER=1491"
   ],
   "compiler_proof": {
     "compiler": "3.13.4",
-    "dead_declaration_count": 268,
-    "diagnostic_sha256": "8007ec4bcaced6fd6db68f7242f44ada2e706312935cbc462b69ddfdc450e56c",
+    "dead_declaration_count": 353,
+    "diagnostic_sha256": "61faa629c7512f619cf0c9703b22820ae30ddcb9a1ece1753fea062090c19c2c",
     "dump_schema": "5.1",
     "emitted_witnesses": [
       "package:colabroom/features/auth/supabase_auth_screen.dart::PasswordWithItsRule.build",
@@ -28,36 +28,36 @@
     ],
     "forbidden_executable_count": 0,
     "ordinary_library_bytes": {
-      "features/auth/supabase_auth_screen.dart": 38439,
-      "features/workspace/live_performance_screen.dart": 221099,
-      "features/workspace/reference_recorder_sheet.dart": 61063,
-      "features/workspace/song_sheet_panel.dart": 42286,
+      "features/auth/supabase_auth_screen.dart": 40158,
+      "features/workspace/live_performance_screen.dart": 256946,
+      "features/workspace/reference_recorder_sheet.dart": 61477,
+      "features/workspace/song_sheet_panel.dart": 42428,
       "services/hearing_harmony.dart": 3327,
-      "services/song_analysis_service.dart": 67920
+      "services/song_analysis_service.dart": 70331
     },
     "output_units": [
       "main.dart.js"
     ]
   },
-  "inventory_sha256": "e9020fb8f3e4606de2334d58af63132252d3df9be02985bd6a08bdee91214e59",
+  "inventory_sha256": "381394b669a87088df2f2f5cd5fe7c3bad37a32f084e1e00a1c886b184ea0b0e",
   "native_dependency_staging": {
     "excluded_packages": [
       "equatable",
       "purchases_flutter"
     ],
-    "native_graph_sha256": "c68ad9be694b60e0ad8a8626400973f50432a949fa43b5f779044ca57071e209",
-    "original_lock_sha256": "f5e94c6489319316e5534545263d14c65bbf39f21d465aa8feaad69e358c43cf",
-    "original_manifest_sha256": "7badc0fca145d9ebfdab3381b6d9ff6933b48f0c5a5c032c5c210c234df3726f",
-    "recipe_sha256": "d90391044fa731336c1ef8bbefc2044b916819b3ae5da37a926e528d8e7b9ae5",
-    "source_inputs_sha256": "13cbf83c31bed6d78990b5ae8706fc6f985ff543810e6d2aecc925a010bc0530",
-    "source_sha": "b49419cfefd0c458253e89df6e3b87ca2939457a",
-    "staged_inputs_sha256": "a85eadf98a34f99752daeaa9ff0b070ae405b4e56d9162c431d3b45c7d686fa5",
-    "staged_lock_sha256": "b6ad73791d4104273d92820b7a3692e80b25de2d8f36d90e4f61111603050d3c",
-    "staged_manifest_sha256": "9f81ba762e4232560a14e031d049c1b7c8330c4c9b3437950b2a3e14a9d718dd",
+    "native_graph_sha256": "33d33ac93c30dab60f696ca5f2cdba714693617227d3dfd50b12918617a76082",
+    "original_lock_sha256": "90ddaa9b0216a5e16e050997aac69eed438e60a89779edfced79bce774b56a9b",
+    "original_manifest_sha256": "7bb6223ed7ed8fffc21e5d5a80efbd704bc3e8a7bbdd258e19d4ce44b7d00165",
+    "recipe_sha256": "73cabd1e5c36f57b3bf5429d7c3ac4f4761aef15fe66b601fbf2718030483e2b",
+    "source_inputs_sha256": "592c6427be925f8690b5f3e896bb746b90f10907fb19dd97bbd3ddbcbbe55f21",
+    "source_sha": "de8c79e8a30aa3e105ff0ff6ef8e94b97450800b",
+    "staged_inputs_sha256": "bfb4f5386c01feb941d2c16dc5100da8e8a40b5733c8afcdf9d973e3858f4adf",
+    "staged_lock_sha256": "8b1eb4817cd42bb5c12b84d6d2adba11d310fbdd7ba3d378fd8d4a3b50becf9f",
+    "staged_manifest_sha256": "b4b03f94ac2db75f4163665b893c76d57b2f19cd8cb1dce3e9bb66d5e12061b5",
     "transformation": "exclude-native-revenuecat-v1"
   },
   "repository": "Decibel-Zero-LLC/CoLabRoom-Flutter",
-  "run_id": "45845744984",
+  "run_id": "47387345770",
   "schema": 2,
   "scripts": {
     "404.html": {
@@ -144,6 +144,10 @@
       "bytes": 3581677,
       "sha256": "e924eaafd801d41e017d178f3fd5cf8a417f641fe35c9ed34a4e1d7582283e0c"
     },
+    "cast.html": {
+      "bytes": 2475,
+      "sha256": "05ba49c491e2866c55d31694aebbe6b543b6a7e344637cfff68027c081bc3337"
+    },
     "confirmed.html": {
       "bytes": 5926,
       "sha256": "97968bb15eeaec70a04f79f02ef81fc572063af9f6fd63bdbdf58cf893f86e0c"
@@ -153,8 +157,8 @@
       "sha256": "2beb1ce6b159c71540aa66030af1d7964b6a92377cc78473745e02f97b74effe"
     },
     "flutter_bootstrap.js": {
-      "bytes": 13093,
-      "sha256": "d8f905e7cb3d29d81642ffa3543b0438cf4792274651fddbacb583d1813f8fd3"
+      "bytes": 13094,
+      "sha256": "2bba0f3db684e7b7fe5e9ae9da7252c374bc4f11388bc0fbe5d3c4af078c3745"
     },
     "flutter_service_worker.js": {
       "bytes": 784,
@@ -165,14 +169,22 @@
       "sha256": "ddf1256debc4f4487fc07702459459479810a9d669046ae3d1412045a863d9fc"
     },
     "main.dart.js": {
-      "bytes": 13654333,
-      "sha256": "e7c691376c69c992d55fe26b6751699cc8592643978c83d96b5a8fea85ab99b1"
+      "bytes": 14252394,
+      "sha256": "37e534e49a363b7ed2fba5fe56f31117f5c9bfdf21c4c429d73fdfdd7f4796bd"
+    },
+    "show.html": {
+      "bytes": 1785,
+      "sha256": "6d064c8106fe3144604ae6a30f8df0653642836215be879ecb45addc1ad44b17"
+    },
+    "show.js": {
+      "bytes": 19276,
+      "sha256": "384f33cd65673b340977aafdf699ad553972b2830d48fb452a4a4fa03f94c717"
     }
   },
   "sdk": {
     "dart": "3.13.4",
     "flutter": "3.47.5"
   },
-  "source_sha": "b49419cfefd0c458253e89df6e3b87ca2939457a",
+  "source_sha": "de8c79e8a30aa3e105ff0ff6ef8e94b97450800b",
   "workflow": ".github/workflows/build-web.yml"
 }

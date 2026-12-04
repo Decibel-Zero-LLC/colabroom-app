@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    The Google Cast receiver for Show on a screen: registered as the Custom
+    Web Receiver "CoLabRoom" (Application ID 84E185FB) at
+    https://app.colabroom.com/cast.html. The phone that cast here sends the
+    show's secret on the message channel urn:x-cast:com.colabroom.show, and
+    this page follows the song exactly as show.html does (show.js, show.css).
+    It plays no sound: the sound stays with the phone or the PA.
+
+    It stops itself when the phone says the show has ended, when the last
+    phone disconnects, or at the show's end time.
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>CoLabRoom</title>
+  <link rel="stylesheet" href="show.css">
+  <script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
+</head>
+<body>
+  <div class="fog"></div>
+  <div class="stand"><div class="col"></div><i class="edge t"></i><i class="edge b"></i></div>
+  <div class="wait">Waiting for the phone</div>
+  <div class="mark"></div>
+  <script src="show.js"></script>
+  <script>
+    (function () {
+      var NAMESPACE = 'urn:x-cast:com.colabroom.show';
+      var page = ShowPage.cast();
+      var context = cast.framework.CastReceiverContext.getInstance();
+      // Ended, one way or another: the receiver closes and the TV goes back
+      // to what it was showing before.
+      page.onEnd = function () { context.stop(); };
+      context.addCustomMessageListener(NAMESPACE, function (event) {
+        var data = event.data;
+        if (typeof data === 'string') { try { data = JSON.parse(data); } catch (_) { data = {}; } }
+        if (data && typeof data.secret === 'string') {
+          page.join(data.secret.toLowerCase());
+          context.sendCustomMessage(NAMESPACE, event.senderId, { joined: true });
+        }
+      });
+      context.addEventListener(cast.framework.system.EventType.SENDER_DISCONNECTED, function () {
+        if (context.getSenders().length === 0) context.stop();
+      });
+      var options = new cast.framework.CastReceiverOptions();
+      options.customNamespaces = {};
+      options.customNamespaces[NAMESPACE] = cast.framework.system.MessageType.JSON;
+      // No media plays here, so the receiver must not close itself for being idle.
+      options.disableIdleTimeout = true;
+      context.start(options);
+    })();
+  </script>
+</body>
+</html>

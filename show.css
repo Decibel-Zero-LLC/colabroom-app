@@ -1,0 +1,126 @@
+/* Show on a screen: the song on a TV, a laptop or a bandmate's phone.
+ * Shared by show.html and cast.html. Every colour is the app's own
+ * (lib/app/colabroom_theme.dart, AppColors); the faces are the app's: the
+ * platform sans for words, JetBrains Mono Bold for chords and Fraunces for
+ * the one heading, both from the app's own bundled files. Nothing is fetched
+ * from anywhere else. */
+@font-face { font-family: "JBM"; src: url(assets/fonts/JetBrainsMono-Bold.ttf); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url(assets/google_fonts/Fraunces-Medium.ttf); font-weight: 500; font-display: swap; }
+
+:root {
+  color-scheme: dark;
+  --ink: #030812;
+  --surface: #081225;
+  --raised: #0C1B33;
+  --cyan: #3AD3FF;
+  --blue: #2B6FFF;
+  --text: #F8FBFF;
+  --muted: #91A0BB;
+  --silver: #B0B8C3;
+  --panel-line: #272E37;
+  --chosen-fill: #112A32;
+  --playing-line: #0B2433;
+  --gold: #E3B34D;
+  --recording: #FF6178;
+  --sans: Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --serif: Fraunces, Georgia, serif;
+  --travel: 320ms;
+  --curve: cubic-bezier(0.2, 0, 0, 1);
+  /* Words and chords at phone size; a wide screen sets its own below. */
+  --W: min(7vw, 30px);
+  --C: calc(var(--W) * .58);
+  --gut: 18px;
+}
+@media (min-width: 700px) {
+  :root { --W: max(26px, min(4.5vw, 8vh)); --C: calc(var(--W) * .51); --gut: 8.8vw; }
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--ink); color: var(--text); font-family: var(--sans); overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+
+/* The fog, very faint and still: a little of the app's blue rising from the floor. */
+.fog { position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background: radial-gradient(110% 55% at 50% 118%, rgba(43, 111, 255, .13), rgba(43, 111, 255, 0) 70%); }
+
+/* The mark, small, in the corner. */
+.mark { position: fixed; right: max(16px, 3.3vw); bottom: max(14px, 4.4vh); z-index: 12; display: flex; align-items: center; gap: .45em;
+  font: 500 max(13px, 1.35vw)/1 var(--sans); letter-spacing: -.2px; opacity: .55; }
+.mark svg { width: 1.3em; height: 1.3em; display: block; }
+.mark .room { color: var(--cyan); }
+body.code .mark { opacity: .8; }
+
+/* The code, typed once */
+.entry { position: fixed; inset: 0; z-index: 5; display: none; flex-direction: column; align-items: center; justify-content: center; gap: max(24px, 4vh); padding: 24px; }
+body.code .entry { display: flex; }
+.entry h1 { margin: 0; font: 500 max(26px, 3.33vw)/1.15 var(--serif); letter-spacing: -.5px; text-align: center; }
+.boxes { position: relative; display: flex; gap: max(8px, 1.15vw); align-items: center; }
+.boxes .gap { width: max(8px, 1.35vw); }
+.box { width: max(42px, 5.8vw); height: max(54px, 7.1vw); border-radius: max(10px, 1.15vw); border: 2px solid var(--panel-line); background: rgba(8, 18, 37, .8);
+  display: flex; align-items: center; justify-content: center; font: 600 max(26px, 3.75vw)/1 var(--sans); color: var(--text); font-variant-numeric: tabular-nums; }
+.box.on { border-color: var(--cyan); background: var(--chosen-fill); }
+.box.on::after { content: ""; display: block; width: max(2px, .21vw); height: 52%; background: var(--cyan); border-radius: 2px; animation: caret 1.1s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0; } }
+.boxes input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; border: 0; font-size: 16px; color: transparent; background: transparent; caret-color: transparent; }
+.said { min-height: 1.4em; font: 400 max(15px, 1.45vw)/1.4 var(--sans); color: var(--muted); text-align: center; }
+
+/* The stand: the whole glass is the song */
+.stand { position: fixed; inset: 0; z-index: 2; display: none; overflow: hidden; }
+body.live .stand { display: block; }
+.col { position: absolute; left: 0; right: 0; top: 0; transition: transform var(--travel) var(--curve); will-change: transform; isolation: isolate; }
+.edge { position: absolute; left: 0; right: 0; pointer-events: none; z-index: 3; }
+.edge.t { top: 0; height: 9%; background: linear-gradient(var(--ink), rgba(3, 8, 18, 0)); }
+.edge.b { bottom: 0; height: 13%; background: linear-gradient(rgba(3, 8, 18, 0), var(--ink)); }
+
+.ln { position: relative; padding: 0 var(--gut) 0 calc(var(--gut) + var(--W) * .7); text-indent: calc(var(--W) * -.7); margin-bottom: calc(var(--W) * .34); font: 500 var(--W)/1.22 var(--sans); color: var(--text);
+  letter-spacing: -.1px; transition: opacity var(--travel) var(--curve); overflow-wrap: anywhere; }
+.ln.chords { line-height: calc(var(--W) * 1.22 + var(--C) * 1.25); }  /* room over every wrapped line for its chords */
+.ln .a { display: inline-block; width: 0; position: relative; text-indent: 0; }  /* a long line breaks with its second half set in, as drawn */
+.ln .a b { position: absolute; left: 0; bottom: calc(var(--W) * .82 + 2px); font: 700 var(--C)/1 "JBM", ui-monospace, monospace; color: var(--gold); white-space: nowrap; letter-spacing: 0; }
+.part { font: 600 calc(var(--C) * .78)/1.2 var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--muted);
+  padding: 0 var(--gut); margin: calc(var(--W) * .5) 0 calc(var(--W) * .12); transition: opacity var(--travel) var(--curve); }
+body.words-only .ln .a { display: none; }
+/* A part played with nobody singing: its chords in a row, the repeat after them, and gone with Words only */
+.ln.alone { text-indent: 0; padding-left: var(--gut); }
+.ln.alone b { display: inline-block; margin-right: calc(var(--C) * .9); font: 700 var(--C)/1.6 "JBM", ui-monospace, monospace; color: var(--gold); white-space: nowrap; letter-spacing: 0; }
+.ln.alone b.x { color: var(--muted); }
+body.words-only .ln.alone b { visibility: hidden; }
+body.words-only .ln.chords { line-height: 1.22; }
+
+/* Where the song is: brightness says it, the playing line's own ground and rail say it twice */
+.ln.past, .part.past { opacity: .26; }
+.ln.just, .part.just { opacity: .38; }
+.ln.next, .part.next { opacity: .78; }
+.ln.later, .part.later { opacity: .55; }
+.ln.far, .part.far { opacity: .42; }
+.ln.now { opacity: 1; }
+.ln.now::before { content: ""; position: absolute; left: calc(var(--gut) - 12px); right: calc(var(--gut) - 12px); top: calc(var(--W) * -.1);
+  bottom: calc(var(--W) * -.16); background: var(--playing-line); border-radius: 12px; z-index: -1; }
+.ln.now::after { content: ""; position: absolute; left: calc(var(--gut) - 12px); top: calc(var(--W) * -.1 + 8px); bottom: calc(var(--W) * -.16 + 8px);
+  width: 3px; border-radius: 2px; background: var(--cyan); }
+/* A line with chords has its leading split above and below: hug the words. */
+.ln.chords.now::before { top: calc(var(--W) * -.14); bottom: calc(var(--C) * .42); }
+.ln.chords.now::after { top: calc(var(--W) * -.14 + 8px); bottom: calc(var(--C) * .42 + 8px); }
+.ln.chords .prog { bottom: calc(var(--C) * .62); }
+body.words-only .ln.chords.now::before { top: calc(var(--W) * -.12); bottom: calc(var(--W) * -.16); }
+body.words-only .ln.chords.now::after { top: calc(var(--W) * -.12 + 8px); bottom: calc(var(--W) * -.16 + 8px); }
+body.words-only .ln.chords .prog { bottom: calc(var(--W) * -.04); }
+.ln .prog { position: absolute; left: var(--gut); height: 2px; bottom: calc(var(--W) * -.04); width: 0; border-radius: 1px;
+  background: linear-gradient(90deg, var(--cyan), rgba(58, 211, 255, .25)); opacity: .8; transition: width 500ms linear; }
+
+/* A bandmate's phone: the song's name over the words, nothing about anybody */
+.top { position: fixed; left: 0; right: 0; top: 0; z-index: 10; display: none; align-items: center; gap: 10px; padding: 14px 18px 26px;
+  background: linear-gradient(var(--ink) 60%, rgba(3, 8, 18, 0)); font: 500 15px var(--sans); color: var(--silver); }
+.top .t { font: 500 17px/1.2 var(--serif); color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.top .k { margin-left: auto; color: var(--muted); font-size: 14px; white-space: nowrap; }
+@media (max-width: 699px) { body.live .top { display: flex; } body.live .col { padding-top: 64px; } body.live .mark { display: none; } }
+
+/* A quiet line while the phone is away */
+.wait { position: fixed; left: 50%; bottom: max(18px, 5vh); transform: translateX(-50%); z-index: 11; display: none; padding: 10px 18px; border-radius: 999px;
+  border: 1px solid var(--panel-line); background: rgba(8, 18, 37, .9); font: 500 max(14px, 1.2vw) var(--sans); color: var(--silver); white-space: nowrap; }
+body.away .wait { display: block; }
+
+@media (prefers-reduced-motion: reduce) {
+  .col, .ln, .part, .ln .prog { transition: none; }
+  .box.on::after { animation: none; }
+}

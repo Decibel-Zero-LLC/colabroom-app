@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    Show on a screen (colabroom.com/show lands here): a song from somebody's
+    Perform, live on a TV, a laptop or a bandmate's phone. Type the code the
+    phone shows, or scan its QR, which opens this page with the show's secret
+    after the #. The page and its script are web/show.js; the look is
+    web/show.css, shared with the Google Cast receiver (cast.html).
+
+    It collects nothing: no cookie, nothing stored, no account. It talks only
+    to CoLabRoom's own server, to trade the code and to follow the song.
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>CoLabRoom</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="show.css">
+</head>
+<body class="code">
+  <div class="fog"></div>
+  <div class="top"><span class="t"></span><span class="k"></span></div>
+  <main class="entry">
+    <h1>The code on your phone</h1>
+    <label class="boxes" aria-label="The six-digit code on your phone">
+      <span class="box"></span><span class="box"></span><span class="box"></span>
+      <span class="gap"></span>
+      <span class="box"></span><span class="box"></span><span class="box"></span>
+      <input inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" autofocus>
+    </label>
+    <div class="said" role="status"></div>
+  </main>
+  <div class="stand" aria-live="polite"><div class="col"></div><i class="edge t"></i><i class="edge b"></i></div>
+  <div class="wait">Waiting for the phone</div>
+  <div class="mark"></div>
+  <script src="show.js"></script>
+  <script>ShowPage.browser();</script>
+</body>
+</html>
