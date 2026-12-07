@@ -1,0 +1,74 @@
+{
+  "_about": "The guided tour's practice song. A PLACEHOLDER until Taylor's own recording arrives: drop his recording in as sample_song.m4a, his parts in stems/, and write what the engine heard in it here (chords, words, sections, key, bpm). Every chord appears at least twice, so a fix asks Every D?. Nothing else changes. Read by lib/features/tour/sample_song.dart.",
+  "placeholder": true,
+  "recording": "assets/tour/sample_song.m4a",
+  "durationMs": 32000,
+  "key": "G major",
+  "bpm": 96,
+  "beatsPerBar": 4,
+  "chords": [
+    {
+      "startMs": 0,
+      "endMs": 4000,
+      "chord": "G"
+    },
+    {
+      "startMs": 4000,
+      "endMs": 8000,
+      "chord": "D"
+    },
+    {
+      "startMs": 8000,
+      "endMs": 12000,
+      "chord": "G"
+    },
+    {
+      "startMs": 12000,
+      "endMs": 16000,
+      "chord": "C"
+    },
+    {
+      "startMs": 16000,
+      "endMs": 20000,
+      "chord": "C"
+    },
+    {
+      "startMs": 20000,
+      "endMs": 24000,
+      "chord": "G"
+    },
+    {
+      "startMs": 24000,
+      "endMs": 28000,
+      "chord": "D"
+    },
+    {
+      "startMs": 28000,
+      "endMs": 32000,
+      "chord": "G"
+    }
+  ],
+  "sections": [
+    {
+      "startMs": 0,
+      "endMs": 16000,
+      "label": "Verse"
+    },
+    {
+      "startMs": 16000,
+      "endMs": 32000,
+      "label": "Chorus"
+    }
+  ],
+  "words": [
+    {
+      "line": "Streetlights blur like a warning in the rain",
+      "startMs": 0
+    },
+    {
+      "line": "Your frequency keeps calling out my name",
+      "startMs": 16000
+    }
+  ],
+  "stems": []
+}

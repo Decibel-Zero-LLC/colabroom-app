@@ -1,7 +1,7 @@
 {
   "build": {
-    "name": "0.6.1492",
-    "number": 1492
+    "name": "0.6.1493",
+    "number": 1493
   },
   "build_flags": [
     "--release",
@@ -9,15 +9,15 @@
     "--source-maps",
     "--no-web-resources-cdn",
     "--dart-define=AUTH_REDIRECT_URL=https://app.colabroom.com/",
-    "--dart-define=BUILD_REF=9e20274",
-    "--build-name=0.6.1492",
-    "--build-number=1492",
-    "--dart-define=BUILD_NUMBER=1492"
+    "--dart-define=BUILD_REF=1f8de24",
+    "--build-name=0.6.1493",
+    "--build-number=1493",
+    "--dart-define=BUILD_NUMBER=1493"
   ],
   "compiler_proof": {
     "compiler": "3.13.4",
     "dead_declaration_count": 269,
-    "diagnostic_sha256": "5a8ff14c936ee7e615a2b6d037f91f695249acb1dd421170414bf18efdedc962",
+    "diagnostic_sha256": "66a63e64971b4359ceab2416bd15ae9da58fc1337c8228744a3c0c5bbface5bb",
     "dump_schema": "5.1",
     "emitted_witnesses": [
       "package:colabroom/features/auth/supabase_auth_screen.dart::PasswordWithItsRule.build",
@@ -49,16 +49,16 @@
     "native_graph_sha256": "2d3d5b3f7d3d8b32d61c68dad896cfd3f4bda651859ae53f1e8d5a7adf528cce",
     "original_lock_sha256": "61f8d8325aaeb9c1b0592b3dc8d465f6602a0961f45e1cc5ef4cfeee1a6423e5",
     "original_manifest_sha256": "56ca7cdfb0ab14656aeee73707b7f6c2bd7ec9385f10e7dd7593e512753ca055",
-    "recipe_sha256": "0fbb39565f08ef2ec66545569922c7d88202a5e12aa13d67a415d98b47b4c213",
-    "source_inputs_sha256": "b84d7bb3540cf5ae3b1a426aea18b79798a190e9d11787add768906e3d67ba85",
-    "source_sha": "9e20274ff6ce7ff1c6ab346fc1a59db1f9d8a7e4",
-    "staged_inputs_sha256": "d10caf7c0294875eeb22b7de39c472fa82f0ea53324fa0921c4ce6e69ad01a4e",
+    "recipe_sha256": "5f93d72912b730eef64f1b0b8617e488cb5600e1ff43996302a4fdae44fca982",
+    "source_inputs_sha256": "a49391ffcb406870bbc7bd76d52cb7b727ed91d4f4f27b929877f0086c3f370a",
+    "source_sha": "1f8de24d9db476afbf9c58d2b4c1103b66ebd071",
+    "staged_inputs_sha256": "525bea80d3f82b984b07cf9d2c56b9e55386abb175371e59d3d9af647aff4c31",
     "staged_lock_sha256": "d60e846f93b690d3f74a5a2ad8f565d7616d798a13e00e9697dab82c44a25aa9",
     "staged_manifest_sha256": "e892ff36f8d8ed2f2cedf51c3da15a0530f0c8b5cb491e8f83974decbe3bcd2f",
     "transformation": "exclude-native-revenuecat-v1"
   },
   "repository": "Decibel-Zero-LLC/CoLabRoom-Flutter",
-  "run_id": "47868418334",
+  "run_id": "47896539233",
   "schema": 2,
   "scripts": {
     "404.html": {
@@ -159,7 +159,7 @@
     },
     "flutter_bootstrap.js": {
       "bytes": 13119,
-      "sha256": "d494df8ac732a8c95bb31bb363459f4af959813b91c4d29980436ff252ba3bd7"
+      "sha256": "929dad427afedd4e9f0c18eac3be081fa1390efe667f89a03582e0f213bc9ac6"
     },
     "flutter_service_worker.js": {
       "bytes": 784,
@@ -171,7 +171,7 @@
     },
     "main.dart.js": {
       "bytes": 14678097,
-      "sha256": "1639c289f8b855476cfb718ea54011610242637a61641bda8fd27a337318cb0b"
+      "sha256": "23b129004053b181ad9a3c69b7c4ae7629b4f6b49b7989be5f3ad499922634bb"
     },
     "show.html": {
       "bytes": 1785,
@@ -186,6 +186,6 @@
     "dart": "3.13.4",
     "flutter": "3.47.5"
   },
-  "source_sha": "9e20274ff6ce7ff1c6ab346fc1a59db1f9d8a7e4",
+  "source_sha": "1f8de24d9db476afbf9c58d2b4c1103b66ebd071",
   "workflow": ".github/workflows/build-web.yml"
 }

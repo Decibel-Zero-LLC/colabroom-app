@@ -19302,7 +19302,7 @@ return A.b(A.d2(null,null,!0,null,new A.fEG(e,d),a,null,!0,t.Uz),$async$bHU)
 case 3:n=a1
 if(n==null||n.a.length===0||!c.$0()){s=1
 break}A.bT()
-m=new A.aBe("0.6.1492 (9e20274)","web")
+m=new A.aBe("0.6.1493 (1f8de24)","web")
 p=5
 k=n.a
 j=$.nz.length!==0?B.c.ga9($.nz):$.fj
@@ -25707,7 +25707,7 @@ fx0:function fx0(){},
 fry:function fry(){},
 frz:function frz(){},
 hmy(a){var s=null,r=$.Da().a,q=r?"On":"Only when I ask"
-return A.a([new A.uS(s,"what_this_app_is_for","What this app is for","tour guide welcome about onboarding getting started places open mic answers what you play where sound like",new A.fx1(a),s),new A.uS(s,"see_the_welcome_again","See the welcome again","welcome onboarding tour lights fog questions again replay intro",A.igu(),s),new A.uS(s,"take_the_tour","Take the tour",u.ca,A.ibn(),s),new A.uS(r,"tips_and_guides","Tips and guides","tips guides hints help show me around first time new here turn off stop showing tips onboarding hide tips",new A.fx2(),q),new A.uS(s,"ask_a_person","Ask a person","help support question how contact person human ask common questions answers",new A.fx3(a),s),new A.uS(s,"feedback","Send feedback","support report problem screenshot contact",new A.fx4(),s),new A.uS(s,"terms","Terms","legal conditions terms of service",new A.fx5(),s),new A.uS(s,"privacy_policy","Privacy policy","legal data privacy page",new A.fx6(),s),new A.uS(s,"licences","Open-source licenses","licence license licenses attribution copyright",new A.fx7(),s),new A.uS(s,"version","Version","version build number",s,"0.6.1492 (9e20274)")],t.d_)},
+return A.a([new A.uS(s,"what_this_app_is_for","What this app is for","tour guide welcome about onboarding getting started places open mic answers what you play where sound like",new A.fx1(a),s),new A.uS(s,"see_the_welcome_again","See the welcome again","welcome onboarding tour lights fog questions again replay intro",A.igu(),s),new A.uS(s,"take_the_tour","Take the tour",u.ca,A.ibn(),s),new A.uS(r,"tips_and_guides","Tips and guides","tips guides hints help show me around first time new here turn off stop showing tips onboarding hide tips",new A.fx2(),q),new A.uS(s,"ask_a_person","Ask a person","help support question how contact person human ask common questions answers",new A.fx3(a),s),new A.uS(s,"feedback","Send feedback","support report problem screenshot contact",new A.fx4(),s),new A.uS(s,"terms","Terms","legal conditions terms of service",new A.fx5(),s),new A.uS(s,"privacy_policy","Privacy policy","legal data privacy page",new A.fx6(),s),new A.uS(s,"licences","Open-source licenses","licence license licenses attribution copyright",new A.fx7(),s),new A.uS(s,"version","Version","version build number",s,"0.6.1493 (1f8de24)")],t.d_)},
 alW(a,b,c){var s=A.b_(a,!1)
 A.M(a,!1).ar(A.aV(new A.fAd(s,new A.fAe(b,c)),!1,B.dla,t.H))},
 hkp(a){var s,r,q,p,o,n=B.e.t(a).toLowerCase()
@@ -81579,7 +81579,7 @@ N8(a,b,c,d){return A.ilN(a,b,c,d)},
 ilN(a,b,c,d){var s=0,r=A.h(t.y),q,p=2,o=[],n,m,l,k,j,i,h
 var $async$N8=A.c(function(e,f){if(e===1){o.push(f)
 s=p}for(;;)switch(s){case 0:A.bT()
-m=new A.aBe("0.6.1492 (9e20274)","web")
+m=new A.aBe("0.6.1493 (1f8de24)","web")
 l=a==null?null:B.e.t(a)
 k=m.a
 m=m.b
@@ -126764,7 +126764,7 @@ m===$&&A.j()
 n=m
 if(n.gbu().e.a==null){s=1
 break}s=7
-return A.b(n.aZ("app_sessions").hc(0,A.I(["id",$.bIn(),"app_version","0.6.1492","platform","web"],t.N,t.z)),$async$bKk)
+return A.b(n.aZ("app_sessions").hc(0,A.I(["id",$.bIn(),"app_version","0.6.1493","platform","web"],t.N,t.z)),$async$bKk)
 case 7:p=2
 s=6
 break
@@ -155621,7 +155621,7 @@ var s=0,r=A.aRL($async$$0,t.hz),q,p=2,o=[],n=[],m=this,l,k,j,i,h,g
 return A.aRW(r)},
 $S:941}
 A.fAr.prototype={
-$1(a){return A.fPJ(new A.at2("CoLabRoom","0.6.1492 (9e20274)",null),a,B.csX,null)},
+$1(a){return A.fPJ(new A.at2("CoLabRoom","0.6.1493 (1f8de24)",null),a,B.csX,null)},
 $S:1248}
 A.bmZ.prototype={
 gbQP(){return"Open-source licenses"},
@@ -186262,7 +186262,7 @@ var $async$Vw=A.c(function(d,e){if(d===1)return A.d(e,r)
 for(;;)switch(s){case 0:A.bT()
 p=t.z
 s=2
-return A.b(q.e.ap("ask_for_help",A.I(["in_question",b,"in_matched_answer",a,"in_route",c,"in_platform","web","in_app_version","0.6.1492 (9e20274)"],t.N,p),p),$async$Vw)
+return A.b(q.e.ap("ask_for_help",A.I(["in_question",b,"in_matched_answer",a,"in_route",c,"in_platform","web","in_app_version","0.6.1493 (1f8de24)"],t.N,p),p),$async$Vw)
 case 2:return A.e(null,r)}})
 return A.f($async$Vw,r)},
 FV(a){return this.c5w(a)},
@@ -198744,7 +198744,7 @@ for(;;)switch(s){case 0:n=p.b
 m=a.b
 if(m==null)m=""
 s=3
-return A.b(n.e.Vj("0.6.1492 (9e20274)",A.hZA(),m),$async$$1)
+return A.b(n.e.Vj("0.6.1493 (1f8de24)",A.hZA(),m),$async$$1)
 case 3:o=c
 m=p.a
 if(m.c!=null&&n===m.e)m.j(new A.eZT(m,o))
@@ -199199,7 +199199,7 @@ J.b3(l,"born",B.e.bB(B.h.l(f),4,"0")+"-"+B.e.bB(B.h.l(e),2,"0")+"-01")
 J.b3(l,"terms_version","2026-10-14")
 J.b3(l,"privacy_version","2026-10-14")
 if(n.gbwf()!=null)J.b3(l,"platform",n.gbwf())
-J.b3(l,"app_version","0.6.1492 (9e20274)")
+J.b3(l,"app_version","0.6.1493 (1f8de24)")
 if(n.gbzF())J.b3(l,"public_by_default",u.be)
 f=$.a78()
 if(f.ga7L()!=null)J.b3(l,"arrived_via",f.ga7L())
@@ -261525,7 +261525,7 @@ A.b2C.prototype={
 u(a){return new A.cT($.amh(),new A.cv7(),this.c,null,t.Pk)}}
 A.cv7.prototype={
 $3(a,b,c){var s=$.amh().a
-if(A.h1b(1492,s)&&s.b)s=B.d_D
+if(A.h1b(1493,s)&&s.b)s=B.d_D
 else{c.toString
 s=c}return s},
 $S:1233}
@@ -264085,7 +264085,7 @@ if(d3!=null){p=d3.a
 m=d3.b
 k=d3.c
 q.push(A.a32(e8,d3.d,e8,e8,e8,!1,k,e8,e8,e8,"unreachable-"+p.b,B.aTm,m,new A.eWF(e7,d3),e8,e8,e8,e8,e8,e8,e8))}d4=$.amh().a
-if(A.h1b(1492,d4)&&d4!=null){p=d4.a
+if(A.h1b(1493,d4)&&d4!=null){p=d4.a
 m=A.fNr()
 m=m===B.aQ5||m===B.aQ6?"Update in the store":"Update"
 q.push(A.a32(e8,m,e8,e8,e8,!1,e8,e8,e8,e8,"update-"+p,B.aTl,"A new version is ready",new A.eWH(),e8,e8,e8,e8,e8,e8,e8))}d5=A.hR0(s.gd1()).dWE(A.haj("song_sheet"))
@@ -327853,7 +327853,7 @@ s=g.gbu().e.a==null?7:8
 break
 case 7:if(h){j=$.bX().b
 j===$&&A.j()}s=9
-return A.b(j.ap("report_anonymous_error",A.I(["in_service",a3,"in_message",J.az(c)>2000?J.amF(c,0,2000):c,"in_stage",a5,"in_severity",a4,"in_app_version","0.6.1492 (9e20274)","in_platform","web"],t.N,t.z),t.H),$async$ut)
+return A.b(j.ap("report_anonymous_error",A.I(["in_service",a3,"in_message",J.az(c)>2000?J.amF(c,0,2000):c,"in_stage",a5,"in_severity",a4,"in_app_version","0.6.1493 (1f8de24)","in_platform","web"],t.N,t.z),t.H),$async$ut)
 case 9:s=1
 break
 case 8:p=11
@@ -327878,7 +327878,7 @@ e.a=h
 e.a=h+"\n"
 d=e.l(0)+c
 s=15
-return A.b(j.ap("report_anonymous_error",A.I(["in_service",a3,"in_message",d.length>2000?B.e.ad(d,0,2000):d,"in_stage",a5,"in_severity",a4,"in_app_version","0.6.1492 (9e20274)","in_platform","web"],t.N,t.z),t.H),$async$ut)
+return A.b(j.ap("report_anonymous_error",A.I(["in_service",a3,"in_message",d.length>2000?B.e.ad(d,0,2000):d,"in_stage",a5,"in_severity",a4,"in_app_version","0.6.1493 (1f8de24)","in_platform","web"],t.N,t.z),t.H),$async$ut)
 case 15:s=13
 break
 case 10:s=4
@@ -327905,7 +327905,7 @@ if(o==null){o=$.bX().b
 o===$&&A.j()}o=o.aZ("analysis_errors")
 p=a.length>8000?B.e.ad(a,0,8000):a
 s=2
-return A.b(o.hc(0,A.I(["severity",e,"service",d,"stage",f,"message",p,"project_id",b,"route",c,"session_id",$.bIn(),"app_version","0.6.1492 (9e20274)","platform","web"],t.N,t.z)),$async$au8)
+return A.b(o.hc(0,A.I(["severity",e,"service",d,"stage",f,"message",p,"project_id",b,"route",c,"session_id",$.bIn(),"app_version","0.6.1493 (1f8de24)","platform","web"],t.N,t.z)),$async$au8)
 case 2:return A.e(null,r)}})
 return A.f($async$au8,r)}}
 A.bYy.prototype={
@@ -339123,7 +339123,7 @@ k===$&&A.j()}k=k.aZ("analysis_errors")
 j=J.az(m)>8000?J.amF(m,0,8000):m
 i=t.z
 s=7
-return A.b(n.fS(k.hc(0,A.I(["severity",e,"service",d,"stage",a0,"message",j,"project_id",b,"route",c,"session_id",$.bIn(),"app_version","0.6.1492 (9e20274)","platform","web"],t.N,i)),i,i,i),$async$F_)
+return A.b(n.fS(k.hc(0,A.I(["severity",e,"service",d,"stage",a0,"message",j,"project_id",b,"route",c,"session_id",$.bIn(),"app_version","0.6.1493 (1f8de24)","platform","web"],t.N,i)),i,i,i),$async$F_)
 case 7:g.$0()
 q=!0
 s=1
@@ -351811,7 +351811,7 @@ if(J.az(m)===0||n.f){s=1
 break}n.j(new A.egc(n))
 l=n.a.gaW4()
 A.bT()
-k=new A.aBe("0.6.1492 (9e20274)","web")
+k=new A.aBe("0.6.1493 (1f8de24)","web")
 j=n.c.a1(t.q).f
 p=4
 c=n.gbh4()
